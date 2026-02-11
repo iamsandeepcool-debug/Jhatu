@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Valentine 💖</title>
+<style>
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 22px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #28a745;
+  color: white;
+}
+
+#no {
+  background: #dc3545;
+  color: white;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Aadil ❤️</h2>
+  <h1>Will you be my Valentine?</h1>
+  <button id="yes" onclick="yesClicked()">Yes 💖</button>
+</div>
+
+<button id="no">No 💔</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", () => {
+  noBtn.style.left = Math.random() * 80 + "vw";
+  noBtn.style.top = Math.random() * 80 + "vh";
+});
+
+function yesClicked() {
+  document.body.innerHTML = `
+    <div style="
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#ff758c,#ff7eb3);
+      color:white;
+      font-family:Arial;
+      text-align:center;
+    ">
+      <h1>Yayyy 💕<br>Aadil is my Valentine ❤️</h1>
+    </div>
+  `;
+}
+</script>
+
+</body>
+</html>
